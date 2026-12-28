@@ -1,0 +1,16 @@
+title: "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory"
+description: |
+  Tests whether a model can answer questions about a user from earlier chat sessions. The 500
+  questions cover information extraction, reasoning across sessions, reasoning about time,
+  updated facts, and declining to answer when the history does not hold the answer. One task
+  gives the model only the relevant sessions, the other the full history of about 115,000 tokens.
+arxiv: https://arxiv.org/abs/2410.10813
+group: Knowledge
+contributors:
+  - himagr24
+version: "1-A"
+tasks:
+  - name: longmemeval_oracle
+    dataset_samples: 500
+  - name: longmemeval_s
+    dataset_samples: 500
